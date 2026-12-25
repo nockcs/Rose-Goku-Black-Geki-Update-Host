@@ -4,6 +4,6 @@
   "version": "1.2",
   "author": "NockCS",
   "description": "Turns Goku Black into his Super Saiyan Rose Form. Replaces the Party Hat skin",
-  "website": "https://example.com/masked-saiyan",
-  "updateUrl": "https://example.com/masked-saiyan/update.json"
+  "website": "https://github.com/nockcs/Rose-Goku-Black-Geki-Update-Host",
+  "updateUrl": "https://raw.githubusercontent.com/nockcs/Rose-Goku-Black-Geki-Update-Host/refs/heads/main/update.json"
 }
